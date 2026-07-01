@@ -5,8 +5,8 @@
 > **Semester:** Genap 2025/2026
 > **Identitas:** Indah Kirana Putri NIM 209250134 Kelas ABI 6
 > ### 🌐 Live Website Links
-* **Halaman Utama (Customer):** [Klik di Sini](https://indahkiranaputri.github.io/IndahBeauteAtalier-OnlineStore/)
-* **Halaman Login Admin:** [Klik di Sini](https://indahkiranaputri.github.io/IndahBeauteAtalier-OnlineStore/admin_login.html)
+* **Halaman Utama (Customer):** [Klik di Sini](https://indahkiranaputri.github.io/coba/)
+* **Halaman Login Admin:** [Klik di Sini](https://indahkiranaputri.github.io/coba/admin_login.html)
 
 ---
 
